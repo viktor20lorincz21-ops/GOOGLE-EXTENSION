@@ -1,0 +1,20 @@
+[
+  {
+    "domain": "example-boutique.com",
+    "code": "REMPLACEZ-MOI",
+    "description": "Exemple : décrivez l'offre ici",
+    "discount": "10% de réduction"
+  },
+  {
+    "domain": "example-boutique.com",
+    "code": "AUTRE-CODE",
+    "description": "Vous pouvez ajouter plusieurs codes pour un même site",
+    "discount": "Livraison gratuite"
+  },
+  {
+    "domain": "autre-site.fr",
+    "code": "CODE2026",
+    "description": "Un seul fichier peut couvrir plusieurs domaines différents",
+    "discount": "-15€ dès 50€ d'achat"
+  }
+]
